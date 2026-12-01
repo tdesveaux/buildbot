@@ -31,7 +31,7 @@
     "axios": "~1.21.0",
     "axios-mock-adapter": "~2.0.0",
     "build-config-buildbot": "*",
-    "eslint": "^9.27.0",
+    "eslint": "^9.39.5",
     "jsdom": "^25.0.0",
     "mobx": "^6.13.4",
     "moment": "^2.29.4",
